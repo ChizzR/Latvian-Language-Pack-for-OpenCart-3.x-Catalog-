@@ -6,6 +6,8 @@ Complete Latvian (lv-LV) language pack for OpenCart 3.x catalog/frontend. Catalo
 
 This translation was generated with **AI assistance (Qwen Code)** and manually reviewed for accuracy.
 
+**Published on [OpenCart Marketplace](https://www.opencart.com/index.php?route=marketplace/extension/info&extension_id=48332)**
+
 ---
 
 ## 📋 Compatible Versions
